@@ -1,5 +1,5 @@
 [project]
-name = "satisfactory-data-parser"
+name = "satisfactory"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -7,10 +7,12 @@ authors = [
     { name = "Jesus Moreno Amor", email = "jesus@morenoamor.com" }
 ]
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "pydantic>=2.12.5",
+]
 
 [project.scripts]
-satisfactory-data-parser = "satisfactory_data_parser:main"
+parse = "satisfactory:main"
 
 [build-system]
 requires = ["uv_build>=0.9.7,<0.10.0"]
